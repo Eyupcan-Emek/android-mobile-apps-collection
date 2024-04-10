@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410736537622",
+    "project_id": "fir-15d3d",
+    "storage_bucket": "fir-15d3d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410736537622:android:85088595ae97ca0428c537",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCShe4Q1Q4T2b6VCM1zpTf7DTmH6Pymg8k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "666739469800",
+    "project_id": "sign-468f5",
+    "storage_bucket": "sign-468f5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666739469800:android:7de46b0f8f9fdfc27ac85d",
+        "android_client_info": {
+          "package_name": "com.example.google_signin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBA6ktVj1GD_SR_vhkwUswKcSCOG4gnpL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
